@@ -6,4 +6,4 @@ This wiki is your one-stop shop for information on the Crop-Prediction-System (C
 
 - [Coding Standards](https://github.com/COS301-SE-2024/Crop-Prediction-System/wiki/Coding-Standards)
 - [Git Standards](https://github.com/COS301-SE-2024/Crop-Prediction-System/wiki/Git-Standards)
-- [Testing Standards & Procedures](https://github.com/COS301-SE-2024/Crop-Prediction-System/wiki/Testing-Standards-&-Procedures)
+- [Testing Strategy](https://github.com/COS301-SE-2024/Crop-Prediction-System/wiki/Testing-Strategy)

@@ -1,13 +1,8 @@
-## Crop Prediction System
-
-# Testing strategy
-
 ### Revision History
 
-| Date | Version | Author | Description |
-| --- | --- | --- | --- |
-| 16/05/24 | 1.0 | Jacobus Smit | Testing strategy for Crop Prediction System |
-|     |     |     |     |
+| Date | Version | Author | Description | Source File |
+| --- | --- | --- | --- | --- |
+| 16/05/24 | 1.0 | Jacobus Smit | Testing strategy for Crop Prediction System | [Link to Download](https://github.com/COS301-SE-2024/Crop-Prediction-System/files/15337219/Crop.Prediction.System.Testing.Strategy.docx) |
 
 <!-- ## Contents -->
 
