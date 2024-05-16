@@ -1,16 +1,14 @@
-# Functional Requirements
-
 ## Core Requirements
 
 - Data Collection
-    - uploading of data
-    - storing of data
-    - data cleaning
-    - data preprocessing
-    - data analysis
+    - Uploading of data
+    - Storing of data
+    - Data cleaning
+    - Data preprocessing
+    - Data analysis
 - ML Model
-    - model training & update
-    - model testing 
+    - Model training & update
+    - Model testing 
 - User Interface
     - User Dashboard
 - Backend System
