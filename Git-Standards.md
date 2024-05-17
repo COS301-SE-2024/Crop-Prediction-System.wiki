@@ -35,7 +35,10 @@ Clear and informative commit messages are crucial for understanding code changes
 
 **Subject line (50 characters or less):**  A concise description of the change, written in the imperative tense and present voice (e.g., "Fix login form validation").
 
-**Example:** ...
+**Example:** 
+
+![image](https://github.com/COS301-SE-2024/Crop-Prediction-System/assets/97939187/08c66e88-1e2d-4e3f-bb80-5e17878db59c)
+
 
 ### 4. Pull Request Guidelines
 
