@@ -1,4 +1,3 @@
-# Git Standards
 
 This document outlines the Git standards we'll follow for version control and collaboration on our AI Crop Prediction PWA project. Using these practices will ensure a smoother workflow, improved code maintainability, and effective teamwork.
 
