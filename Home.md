@@ -11,3 +11,8 @@ This wiki is your one-stop shop for information on the Crop-Prediction-System (C
 - [Coding Standards](https://github.com/COS301-SE-2024/Crop-Prediction-System/wiki/Coding-Standards)
 - [Git Standards](https://github.com/COS301-SE-2024/Crop-Prediction-System/wiki/Git-Standards)
 - [Testing Strategy](https://github.com/COS301-SE-2024/Crop-Prediction-System/wiki/Testing-Strategy)
+
+## Research
+
+- [IoT Sensor & Integration Research](https://github.com/COS301-SE-2024/Crop-Prediction-System/wiki/IoT-Sensor-&-Integration-Research)
+- [Crop Research](https://github.com/COS301-SE-2024/Crop-Prediction-System/wiki/Crop-Research)
