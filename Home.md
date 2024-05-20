@@ -16,3 +16,17 @@ This wiki is your one-stop shop for information on the Crop-Prediction-System (C
 
 - [IoT Sensor & Integration Research](https://github.com/COS301-SE-2024/Crop-Prediction-System/wiki/IoT-Sensor-&-Integration-Research)
 - [Crop Research](https://github.com/COS301-SE-2024/Crop-Prediction-System/wiki/Crop-Research)
+
+## Information
+
+### Using ordered lists example:
+```html
+<ol>
+    <li><strong>Title</strong>: description</li>
+    <ol>
+        <li><strong>Subtitle</strong>: description</li>
+        <li><strong>...</strong>: ...</li>
+    </ol>
+    <li><strong>...</strong>: ...</li>
+</ol>
+```
