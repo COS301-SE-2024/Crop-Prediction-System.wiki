@@ -71,6 +71,8 @@ A combination of manual testing as well as automated testing will be implemented
   - Jest will be used to run the unit tests as well as the integration testing. This will include tests like entering data into the system for evaluation, returning specific variables from the AI model or from the database
 - Cypress:
   - Cypress will be used for End-to-End testing as it can run tests in a real browser, allowing us to simulate user interactions and verify how the entire application behaves
+- PyTest:
+  - PyTest will be used to add testing to all unit tests, integration tests, and end-to-end tests as well as functionality tests since majority of our code will be written in python.
 
 # Entry and Exit Criteria
 
