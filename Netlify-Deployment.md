@@ -1,7 +1,3 @@
-### Demonstrating the Deployment Process on Netlify for an Existing Setup
-
-If your application is already set up with Netlify and GitHub, you can show the deployment process for a pull request as follows:
-
 #### 1. **Make a Change in a New Branch**
 
 Start by creating a new branch for your changes:
