@@ -2,11 +2,9 @@ Welcome to the Crop-Prediction-System wiki!
 
 This wiki is your one-stop shop for information on the Crop-Prediction-System (CPS), a powerful tool designed to help farmers optimize their yields and navigate the challenges of modern agriculture.
 
-## Burndown Chart
+## Burndown Charts
 
-### Demo 1
-
-<img width="608" alt="image" src="https://github.com/COS301-SE-2024/Crop-Prediction-System/assets/29703077/e220bc09-efcf-41c7-a14c-473cf4d03a1a">
+<img width="607" alt="image" src="https://github.com/COS301-SE-2024/Crop-Prediction-System/assets/29703077/f3c0d6b4-8080-43d2-8fe7-3279d2e64436">
 
 ## Documentation
 
