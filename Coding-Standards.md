@@ -1,66 +1,113 @@
-This document outlines the coding standards for the AI Crop Prediction project. These standards aim to improve code readability, maintainability, and consistency across the codebase.
+This document outlines the coding standards for the AI Crop Prediction project. These standards aim to improve code readability, maintainability, and consistency across the codebase. They cover aspects of coding style, linting, formatting, and general coding guidelines for both frontend and backend development.
 
-**Our Technology Stack:**
-- **Frontend:** Nuxt.js, Vue.js
-- **Backend:** Python
-- **Linting:** ESLint, Pylint
-- **Formatting:** Prettier
+### Our Technology Stack:
+- **Frontend**: Nuxt.js, Vue.js
+- **Backend**: Python
+- **Linting**: ESLint, Pylint
+- **Formatting**: Prettier
 
-### 1. General Coding Style
-**Indentation:** 
-- Use 4 tabs/spaces for indentation.
+## 1. General Coding Style
+
+### Indentation:
+- Use 4 tabs for indentation.
 - There must be a space after giving a comma between two function arguments.
 - Each nested block should be properly indented and spaced.
-- Proper Indentation should be there at the beginning and at the end of each block in the program.
-- All braces should start from a new line and the code following the end of braces also start from a new line.
+- Insert a space after commas, colons, and semicolons.
+- All braces should start from a new line and the code following the end of braces also starts from a new line.
 
-**Naming Conventions:**
+### Naming Conventions:
 - Use descriptive and meaningful names that reflect the purpose of the variable, function, or component.
-- Use camelCase for variable and function names, starting with small letters (e.g., userName, calculateTotal).
-- Local variables should be named using camel case lettering starting with small letter (e.g. localData) whereas Global variables names should start with a capital letter (e.g. GlobalData).
+- Use camelCase for variable and function names, starting with small letters (e.g., `userName`, `calculateTotal`).
+- Local variables should be named using camel case lettering starting with small letters (e.g. `localData`) whereas Global variables names should start with a capital letter (e.g. `GlobalData`).
 - It is better to avoid the use of digits in variable names.
-- The name of the function must describe the reason of using the function clearly and briefly.
+- The name of the function must describe the reason for using the function clearly and briefly.
 
-### 2. Frontend (Vue.js & Nuxt.js)
-**Linting:**
-- ESLint with the eslint:recommended and plugin:vue/essential configurations as a base.
-- You can find a list of available ESLint rules for Vue.js here: https://eslint.vuejs.org/user-guide/
-- Consider using a linter config preset like eslint-config-vue for common rules.
+## 2. Frontend (Vue.js & Nuxt.js)
 
-**Formatting:**
-- Use Prettier for consistent code formatting.
-- Configure Prettier according to the project's preferences (e.g., single quotes, semicolons).
+### Linting:
+For our linting purposes, we have chosen ESLint due to its robust features and seamless integration with various development tools. Below are the key reasons and setup instructions:
 
-### 3. Backend (Python)
-**Linting:**
-- Use Pylint to identify potential errors and coding style issues.
-- Configure Pylint according to the project's requirements.
-- Consider using a linter config preset for common rules.
+#### Why ESLint?
+- **Static Analysis**: ESLint statically analyzes your code to quickly identify potential problems and enforce coding standards.
+- **Editor Integration**: It is built into most text editors, providing instant feedback as you code.
+- **CI/CD Integration**: ESLint can be easily integrated into your continuous integration pipeline to ensure code quality across the development lifecycle.
+- We are using the `@nuxt/eslint` module in our `package.json` as it seamlessly integrates with our current setup.
+- **Module Documentation**: For detailed setup instructions, refer to the [nuxt/ESLint Module documentation](https://eslint.nuxt.com/packages/module).
+- **ESLint Rules**: You can find a list of available ESLint rules for Vue.js in the [User Guide | eslint-plugin-vue](https://eslint.vuejs.org/user-guide/).
 
-**Formatting:**
-- Use Prettier for consistent code formatting.
-- Configure Prettier according to the project's preferences (e.g., single quotes, semicolons).
+### Formatting:
+To maintain consistent code formatting, we use Prettier:
 
-### 4. Coding Guidelines
+#### Why Prettier?
+- **Consistency**: Prettier enforces a consistent style across the codebase, reducing the amount of time spent on code reviews and formatting debates.
+- **Automation**: It automatically formats your code, allowing developers to focus on writing code rather than formatting it.
 
-Coding guidelines give some general suggestions regarding the coding style that should be followed for the better readability, writability and reliability of the code.
+#### Configuration:
+Configure Prettier according to the project's preferences. Some common preferences we decided to include:
+- **Single Quotes**: Prefer single quotes over double quotes.
+- **Semicolons**: Determine whether to use semicolons at the end of statements.
+- **Tab Width**: Set how many tabs to indent by.
+- **Print Width**: Set the line length.
 
-**Some of the coding guidelines are given below :**
-- Avoid using a coding style that is too difficult to understand: Code should be easily understandable. The complex code makes maintenance and debugging difficult and expensive.
-- Avoid using an identifier for multiple purposes: Each variable should be given a descriptive and meaningful name indicating the reason behind using it. This is not possible if an identifier is used for multiple purposes as it can lead to confusion to the reader. Moreover, it leads to more difficulty during future enhancements.
-- Code should be well documented: The code should be properly commented for understanding easily. 
-- Comments regarding the statements increase the ability to understand the code.
-- Length of functions should not be very large: Lengthy functions are very difficult to understand. That’s why functions should be small enough to carry out small work and lengthy functions should be broken down into smaller ones for completing small tasks.
+#### Integration:
+- **IDE Integration**: Ensure Prettier is integrated into your IDE to automatically format code on save.
+- **Pre-Commit Hooks**: Use Husky pre-commit hooks to run Prettier before committing code to ensure all committed code is properly formatted.
+- **CI/CD Pipeline**: Integrate Prettier into the CI/CD pipeline to enforce consistent formatting across all code that is merged or deployed.
 
-**File Length:** Keep files at a consistent and maintainable length of between 100 - 150 lines of code.
-**Line Length:** Aim for a maximum line length of 130 characters.
+By following these guidelines, we ensure that our codebase remains clean, readable, and maintainable.
 
-### 5. Enforcement
-Integrate ESLint and Pylint into your IDE for linting on save.
-Integrate Prettier into your IDE for formatting on save.
-We have configured and set up Husky pre-commit hooks to run linters and formatters before being able to commit and push code to the repo.
-We have configured and set up our CI/CD pipeline to run linters and formatting tools as part of the build process.
-Regularly review code for adherence to these standards.
+## 3. Backend (Python)
 
-### 6. Conclusion
+### Linting:
+For our Python backend, we have chosen Pylint for linting due to its comprehensive error checking and code style enforcement. Below are the key reasons and relevant configuration details:
+
+#### Why Pylint?
+- **Error Detection**: Pylint helps identify potential errors and problematic patterns in the code.
+- **Code Style Enforcement**: It enforces coding standards and best practices, ensuring consistency across the codebase.
+- **Extensibility**: Pylint can be configured to suit the project's specific requirements, with options to enable or disable certain checks.
+
+## 4. Coding Guidelines
+
+Coding guidelines provide general suggestions regarding the coding style that should be followed to enhance readability, writability, and reliability of the code. Here are some key guidelines:
+
+- **Avoid Complex Coding Styles**: Code should be easily understandable. Complex code makes maintenance and debugging difficult and expensive.
+
+- **Use Descriptive Identifiers**: Each variable should be given a descriptive and meaningful name indicating its purpose. Avoid using an identifier for multiple purposes, as this can lead to confusion and difficulties during future enhancements.
+
+- **Document Your Code**: Ensure the code is well-documented. Proper comments increase the ability to understand the code. Use comments to explain the "why" behind your code, not just the "what."
+
+- **Keep Functions Small**: Functions should be small and focused on a single task. Lengthy functions are difficult to understand and maintain. Break down lengthy functions into smaller, more manageable ones.
+
+- **File Length and Reusability**: Keep files at a consistent and maintainable length. Aim to minimize code repetition by creating reusable components. This promotes DRY (Don't Repeat Yourself) principles and makes the codebase more maintainable.
+
+- **Consistent Formatting**: Adhere to the project's formatting standards to ensure a consistent look and feel across the codebase. Use tools like Prettier to automate formatting.
+
+#### Reusable Components
+- **Component Design**: Design components to be reusable. This means they should be modular, self-contained, and easily integrated into different parts of the application.
+- **Avoid Code Duplication**: Identify common functionalities and abstract them into reusable components. This reduces code duplication and enhances maintainability.
+- **Parameterization**: Make components flexible by parameterizing them where appropriate. This allows the same component to be used in different contexts with different data or settings.
+- **Documentation**: Document the purpose and usage of reusable components clearly. This helps other developers understand how to use them effectively.
+
+By following these guidelines, we can maintain a high standard of code quality, improve collaboration, and ensure the longevity and scalability of our project.
+
+## 5. Enforcement
+
+To ensure adherence to these coding standards, we have implemented the following enforcement mechanisms:
+
+#### IDE Integration:
+- **Formatting on Save**: Integrate Prettier into your IDE to automatically format your code on save, ensuring consistent code style across the project.
+
+#### Pre-Commit Hooks:
+- **Husky**: We have configured Husky pre-commit hooks to run linters and formatters before committing code. This ensures that only code adhering to our standards is committed to the repository.
+
+#### Continuous Integration:
+- **CI/CD Pipeline**: Our CI/CD pipeline is set up to run linters and formatting tools as part of the build process. This acts as a final check to ensure that all code meets our standards before it is merged or deployed.
+
+#### Regular Code Reviews:
+Conduct regular code reviews to ensure ongoing adherence to these standards. Code reviews help catch issues that automated tools might miss and promote knowledge sharing and best practices among team members.
+
+By integrating these tools and practices into our development workflow, we can maintain high code quality and consistency across the project.
+
+## 6. Conclusion
+
 Adhering to these coding standards will promote code quality, maintainability, and a collaborative development environment. Remember, this document is a living document, so feel free to suggest improvements as the project evolves.
