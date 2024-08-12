@@ -4,7 +4,7 @@ This wiki is your one-stop shop for information on the Crop-Prediction-System (C
 
 ## Burndown Charts
 
-<img width="607" alt="image" src="https://github.com/COS301-SE-2024/Crop-Prediction-System/assets/29703077/f3c0d6b4-8080-43d2-8fe7-3279d2e64436">
+![image](https://github.com/user-attachments/assets/87ceaf17-aa19-40ff-8115-e6802c60d665)
 
 ## Documentation
 
