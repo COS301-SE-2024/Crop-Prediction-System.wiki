@@ -167,4 +167,4 @@ python3 -m pytest
 ### Documentation and Resources 
 
 * Additional Documentation:   
-  * [User Manual](https://docs.google.com/document/d/1u9PagUzVMkX8JQ-NzILNDiJIxb1Gg3cHHzv6jaIW-N0/edit\#heading=h.l2hrjtm5kd8o)  
+  * [User Manual](https://github.com/COS301-SE-2024/Crop-Prediction-System/blob/feature/docs/docs/User%20Manual.pdf)  
